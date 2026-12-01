@@ -30,6 +30,10 @@ const input = new Input(canvas);
 const sounds = new SoundFX();
 let paused = false;
 
+// Debug handle for automated play-tests: lets a test read the live world
+// (phase, score, ball positions) without touching the game's own code.
+window.__neon = { world, input, sounds };
+
 /** Start audio on the first gesture (browsers require a user gesture). */
 function unlockAudio() {
   sounds.unlock();
