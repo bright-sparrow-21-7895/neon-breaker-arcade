@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Neon Breaker — a neon arcade brick-breaker. Smash every brick, catch the power-ups, do not drop the ball." />
+    <title>Neon Breaker — a neon arcade brick-breaker</title>
+    <style>
+      /* Neon Breaker — page chrome. The game itself is drawn on the canvas;
+         this stylesheet only centres it on a dark page, nothing more. */
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #04010a;
+        min-height: 100%;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      #stage {
+        line-height: 0;
+      }
+      canvas {
+        width: min(96vw, calc(96vh * 1.5));
+        height: auto;
+        max-height: 96vh;
+        display: block;
+        border-radius: 6px;
+        box-shadow: 0 0 48px rgba(255, 46, 136, 0.25), 0 0 120px rgba(0, 229, 255, 0.12);
+        cursor: crosshair;
+        background: #070312;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="stage">
+      <canvas id="game" width="960" height="640" aria-label="Neon Breaker game canvas"></canvas>
+    </div>
+    <noscript><p style="color: #eaf6ff; text-align: center;">Neon Breaker needs JavaScript to play.</p></noscript>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
